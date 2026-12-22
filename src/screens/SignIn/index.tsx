@@ -9,7 +9,8 @@ import { Container, Title, Slogan } from './styles';
 import backgroundImg from '../../assets/background.png'
 import { Button } from '../../components/Button';
 
-import { ANDROID_CLIENT_ID, IOS_CLIENT_ID } from '@env';
+const ANDROID_CLIENT_ID = process.env.EXPO_PUBLIC_ANDROID_CLIENT_ID;
+const IOS_CLIENT_ID = process.env.EXPO_PUBLIC_IOS_CLIENT_ID;
 
 WebBrowser.maybeCompleteAuthSession();
 
