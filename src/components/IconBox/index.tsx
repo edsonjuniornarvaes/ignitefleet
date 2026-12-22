@@ -3,7 +3,7 @@ import { IconProps } from 'phosphor-react-native';
 
 import { Container, SizeProps } from './styles';
 
-export type IconBoxProps = (props: IconProps) => JSX.Element;
+export type IconBoxProps = (props: IconProps) => React.ReactElement;
 
 type Props = {
   size?: SizeProps;

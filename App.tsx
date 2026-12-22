@@ -2,7 +2,7 @@ import 'react-native-get-random-values';
 import './src/libs/dayjs';
 
 import { ThemeProvider } from 'styled-components/native';
-import { StatusBar } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
 import { AppProvider, UserProvider } from '@realm/react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { useFonts, Roboto_400Regular, Roboto_700Bold } from '@expo-google-fonts/roboto';
@@ -11,7 +11,7 @@ import { useNetInfo } from '@react-native-community/netinfo';
 
 import theme from './src/theme';
 
-import { REALM_APP_ID } from '@env';
+const REALM_APP_ID = process.env.EXPO_PUBLIC_REALM_APP_ID ?? '';
 
 import { Routes } from './src/routes';
 import { RealmProvider, syncConfig } from './src/libs/realm';
@@ -46,11 +46,7 @@ export default function App() {
             />
           }
 
-          <StatusBar 
-            barStyle="light-content" 
-            backgroundColor="transparent" 
-            translucent 
-          />
+          <StatusBar style="light" />
           <UserProvider fallback={SignIn}>
             <RealmProvider sync={syncConfig} fallback={Loading}>
               <Routes />

@@ -4,7 +4,7 @@ import { useTheme } from 'styled-components/native';
 
 import { Container } from './styles';
 
-export type IconBoxProps = (props: IconProps) => JSX.Element;
+export type IconBoxProps = (props: IconProps) => React.ReactElement;
 
 type Props = TouchableOpacityProps & {
   icon: IconBoxProps;

@@ -4,7 +4,7 @@ import { IconProps } from 'phosphor-react-native';
 import { Container, Title } from './styles';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-type IconBoxProps = (props: IconProps) => JSX.Element;
+type IconBoxProps = (props: IconProps) => React.ReactElement;
 
 
 type Props = {
